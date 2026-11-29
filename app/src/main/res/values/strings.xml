@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SensorGuard</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_sensors">Sensors</string>
+    <string name="nav_audit">Audit Log</string>
+    <string name="monitor_channel_name">Background Sensor Sentinel</string>
+    <string name="monitor_channel_desc">Monitors camera, microphone, and hardware sensor state in real time</string>
+    <string name="alert_channel_name">Sensor Access Alerts</string>
+    <string name="alert_channel_desc">Alerts when camera or microphone becomes active in the background</string>
+</resources>
